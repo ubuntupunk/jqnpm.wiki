@@ -1,6 +1,6 @@
 # Welcome to the [`jqpm`](https://github.com/ubuntupunk/jqpm) wiki!
 
-> **Note:** The original maintainer [Joel Purra](https://joelpurra.com/) has archived his jq module repositories. They can still be cloned and used — or you can fork them and take over maintenance. We believe jq modules are an excellent way to extend jq with additional functionality for working with JSON.
+> **Note:** The original maintainer of "jqnpm" [Joel Purra](https://joelpurra.com/) has archived his jq module repositories. They can still be cloned and used — or you can fork them and take over maintenance. We believe jq modules are an excellent way to extend jq with additional functionality for working with JSON.
 
 Please edit as you see fit - open source is a collaborative effort.
 
