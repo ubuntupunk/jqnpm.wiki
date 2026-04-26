@@ -1,10 +1,11 @@
-# Welcome to the [`jqnpm`](https://github.com/joelpurra/jqnpm) wiki!
+# Welcome to the [`jqnpm`](https://github.com/ubuntupunk/jqnpm) wiki!
+
+> **Note:** The original maintainer [Joel Purra](https://joelpurra.com/) has archived his jq module repositories. They can still be cloned and used — or you can fork them and take over maintenance. We believe jq modules are an excellent way to extend jq with additional functionality for working with JSON.
 
 Please edit as you see fit - open source is a collaborative effort.
 
-- [Introduction to `jqnpm`](https://github.com/joelpurra/jqnpm)
-- [How develop/debug `jqnpm`](https://github.com/joelpurra/jqnpm/blob/master/BUILDING.md)
-- [How to contribute to `jqnpm`](https://github.com/joelpurra/jqnpm/blob/master/CONTRIBUTE.md)
+- [Introduction to `jqnpm`](https://github.com/ubuntupunk/jqnpm)
+- [How to contribute to `jqnpm`](https://github.com/ubuntupunk/jqnpm/blob/master/CONTRIBUTING.md)
 
 ## List of `jqnpm` compatible packages
 
