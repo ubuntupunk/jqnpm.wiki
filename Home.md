@@ -1,13 +1,13 @@
-# Welcome to the [`jqnpm`](https://github.com/ubuntupunk/jqnpm) wiki!
+# Welcome to the [`jqpm`](https://github.com/ubuntupunk/jqpm) wiki!
 
 > **Note:** The original maintainer [Joel Purra](https://joelpurra.com/) has archived his jq module repositories. They can still be cloned and used — or you can fork them and take over maintenance. We believe jq modules are an excellent way to extend jq with additional functionality for working with JSON.
 
 Please edit as you see fit - open source is a collaborative effort.
 
-- [Introduction to `jqnpm`](https://github.com/ubuntupunk/jqnpm)
-- [How to contribute to `jqnpm`](https://github.com/ubuntupunk/jqnpm/blob/master/CONTRIBUTING.md)
+- [Introduction to `jqpm`](https://github.com/ubuntupunk/jqpm)
+- [How to contribute to `jqpm`](https://github.com/ubuntupunk/jqnpm/blob/master/CONTRIBUTING.md)
 
-## List of `jqnpm` compatible packages
+## List of `jqpm` compatible packages
 
 - https://github.com/joelpurra/jq-fallbacks
 - https://github.com/joelpurra/jq-object-sorting
@@ -31,7 +31,7 @@ See the listed packages for inspiration, as well as the `jqnpm generate` templat
 
 ### Example usage
 
-- Run `jqnpm generate` and `cd <package name>`
-- `jqnpm install joelpurra/jq-object-sorting`.
+- Run `jqpm generate` and `cd <package name>`
+- `jqpm install joelpurra/jq-object-sorting`.
 - In `<package name>/jq/main.jq` add `import "joelpurra/jq-object-sorting" as ObjectSorting;`
 - Use with `{ "b": 50, "a": 100} | ObjectSorting::byValueDesc` to get `{ "a": 100, "b": 50 }`.
