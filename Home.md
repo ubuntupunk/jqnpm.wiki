@@ -1,13 +1,13 @@
-# Welcome to the [`jqpm`](https://github.com/ubuntupunk/jqpm) wiki!
+# Welcome to the [`jqnpm`](https://github.com/ubuntupunk/jqpm) wiki!
 
-> **Note:** The original maintainer of "jqnpm" [Joel Purra](https://joelpurra.com/) has archived his jq module repositories. They can still be cloned and used — or you can fork them and take over maintenance. We believe jq modules are an excellent way to extend jq with additional functionality for working with JSON.
+> **Note:** The original maintainer [Joel Purra](https://joelpurra.com/) has archived his jq module repositories. They can still be cloned and used — or you can fork them and take over maintenance. We believe jq modules are an excellent way to extend jq with additional functionality for working with JSON.
 
 Please edit as you see fit - open source is a collaborative effort.
 
-- [Introduction to `jqpm`](https://github.com/ubuntupunk/jqpm)
-- [How to contribute to `jqpm`](https://github.com/ubuntupunk/jqnpm/blob/master/CONTRIBUTING.md)
+- [Introduction to `jqnpm`](https://github.com/ubuntupunk/jqnpm)
+- [How to contribute to `jqnpm`](https://github.com/ubuntupunk/jqnpm/blob/master/CONTRIBUTING.md)
 
-## List of `jqpm` compatible packages
+## List of `jqnpm` compatible packages
 
 - https://github.com/joelpurra/jq-fallbacks
 - https://github.com/joelpurra/jq-object-sorting
